@@ -1,4 +1,4 @@
-![header](/Users/santiagoorrego/Documents/Git/look-again/support-files/header.jpg)
+![header](https://github.com/sorregoxyz/look-again/blob/main/support-files/header.jpg)
 
 # LOOK AGAIN
 
